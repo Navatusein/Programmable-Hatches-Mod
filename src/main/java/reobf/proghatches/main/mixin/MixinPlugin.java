@@ -184,6 +184,7 @@ public static boolean loaded;
         retLate.add("MixinNoFuzzyForProgrammingCircuit");
         retLate.add("MixinHandleProgrammingOnRecipeStart");
         retLate.add("MixinProgrammedPatternTargetKey");
+        retLate.add("MixinProgrammedConfigIcons");
         retLate.add("MixinCraftFromPatternTaskPatch");
         retLate.add("MixinChancePatternEncode");
         retLate.add("MixinChanceTrack");
